@@ -1,7 +1,7 @@
 # PAO1-LHS-FBA-XAI
 # LHS–FBA–XAI Pipeline for *Pseudomonas aeruginosa* PAO1 (*iJD1249*)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.25250502)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25250502.svg)](https://doi.org/10.5281/zenodo.25250502)
 
 Source code and genome-scale metabolic model (GEM) input files accompanying the manuscript:
 
@@ -37,7 +37,7 @@ Single-point Flux Balance Analysis (FBA) under fixed nutrient uptake bounds can 
 | `requirements.txt` | Text | Exact Python package dependencies for reproducing the machine learning, SHAP, and PCA pipeline. |
 
 ### 2. Supplementary Data Files (Archived on Zenodo)
-Supplementary data files are permanently archived on Zenodo (`https://doi.org/10.5281/zenodo.XXXXXXX`):
+Supplementary data files are permanently archived on Zenodo (`https://doi.org/10.5281/zenodo.25250502`):
 * **Supplementary Data 1 (`fba_lhs_sensitivity_iJD1249.csv`):** Complete dataset of 30,000 feasible LHS-FBA simulations (10,000 per medium), including medium labels, solver exit flags, predicted specific growth rates ($\text{h}^{-1}$), 205 exchange uptake capacities (`cap_rxn_*`), and 1,207 internal reaction fluxes (`flujo_int_*`).
 * **Supplementary Data 2 (`shap_mean_abs_importance.csv`):** Global mean absolute TreeSHAP feature importance rankings across all active uptake constraints in SCFM, LB, and M9.
 * **Supplementary Data 3 (`shap_pairwise_interactions.csv`):** Top 10 pairwise TreeSHAP interaction magnitudes per growth medium.
