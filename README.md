@@ -1,7 +1,7 @@
 # PAO1-LHS-FBA-XAI
 # LHS–FBA–XAI Pipeline for *Pseudomonas aeruginosa* PAO1 (*iJD1249*)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.25250502)
 
 Source code and genome-scale metabolic model (GEM) input files accompanying the manuscript:
 
