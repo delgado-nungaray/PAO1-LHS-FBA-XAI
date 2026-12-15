@@ -1,0 +1,10 @@
+## Software Requirements
+
+* **MATLAB R2024b** (with *Optimization Toolbox* for `linprog` dual-simplex solver and *Statistics and Machine Learning Toolbox* for `lhsdesign`).
+* **Python 3.13.3** with the following libraries:
+  * `numpy` (v2.2.5)
+  * `pandas` (v2.2.3)
+  * `scikit-learn` (v1.7.2)
+  * `xgboost` (v3.4.1)
+  * `shap` (v0.54.1)
+  * `matplotlib` & `seaborn`
